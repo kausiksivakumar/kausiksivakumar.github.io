@@ -8,7 +8,7 @@
     {%- endif -%}
     {%- if page.redirect_to -%}
       <!-- <object data="{{ page.redirect_to }}" width="1000" height="1000" type='application/pdf'/> -->
-      <meta http-equiv="refresh" content="0; url={{ page.redirect_to }}/" />
+      <meta http-equiv="refresh" content="0; url={{ page.redirect_to }}" />
     {%- endif -%}
     {% include head.html %}
     {% if jekyll.environment == 'production' %}
