@@ -10,3 +10,5 @@ redirect_to: /assets/pdf/Kausik_Resume.pdf
 # cv_pdf: Kausik_Resume.pdf
 ---
 
+Redirecting to CV... [Click here if it does not open automatically](/assets/pdf/Kausik_Resume.pdf).
+
