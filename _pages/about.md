@@ -9,23 +9,23 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>kausik [at] seas [dot] upenn [dot no spam] edu</p>
+    <p>kausiksivakumar98 [at] gmail [dot] com</p>
 
 news: true  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
-I am currently a Robotics Engineer at [Tutor Intelligence](https://www.tutorintelligence.com/). Here, I have broadly worked on computer vision, and motion planning problems for robotic arms. These are few of my projects here that I am proud of 
+I am an Applied Scientist at the [Robotics and AI Institute](https://rai-inst.com/) (previously Boston Dynamics AI Institute). My work sits at the intersection of **robot foundation models**, **sim2real learning**, and **dexterous manipulation**.
 
-  1. Built the company's primary visual servoing method, that brought our grasping accuracy to under `3mm` under real-world kinematic uncertainitites
-  2. Improved our motion planning stack through employing [TOPPRA](https://arxiv.org/pdf/1707.07239) and building an online method to blend subsequent motion plans
-  3. Fine tuned deep learning based segmentation method - [Segment Anything Model](https://segment-anything.com/) to improve scene understanding and automate robot arm picks
+A few highlights of my recent work:
 
-<!-- I am broadly interested in Manipulation - in a world where robots are no longer confined to controlled environments but are envisioned as seamless companions in our daily lives, the pursuit of enabling them to comprehend and manipulate objects akin to human proficiency becomes paramount. My goal is to understand and attempt to unravel how robots could practically acomplish this behavior.  -->
+  1. **Sim2Real for Dexterous Manipulation**: Developing reinforcement learning policies for dexterous robotic manipulation in simulation with zero-shot sim-to-real transfer, investigating domain randomizations to mitigate uncertainties from visual occlusions, dexterous affordances, friction, and contact dynamics.
+  2. **Vision-Language-Action (VLA) Models**: Trained VLA foundation models for long-horizon bimanual manipulation that demonstrate language steerability, multi-task generalization, and robustness under varying lighting conditions and external perturbations.
+  3. **Diffusion Steering & Visual Distillation**: Built a diffusion steering framework for state-based expert policy generation and large-scale visual DAgger distillation in IsaacLab and Ray, achieving &ge;80% zero-shot RGB sim-to-real success across picking and kitting tasks.
 
-Before this, I was a Robotics student at the [University of Pennsylvania (UPenn)](https://www.grasp.upenn.edu/). I was part of the [PAL group](https://www.seas.upenn.edu/~dineshj/pal/index.html) advised by [Prof. Dinesh Jayaraman](https://www.seas.upenn.edu/~dineshj/) and [Prof. Osbert Bastani](https://obastani.github.io/) where I ventured into the space of robot learning. I received the Outstanding Research Award from UPenn for my contributions toward AI.
+Previously, I worked as a Research Engineer at [NEC Labs America](https://www.nec-labs.com/) (embodied AI, mobile manipulation, physics-informed world models, and autonomous driving) and as a Robotics Engineer at [Tutor Intelligence](https://www.tutorintelligence.com/) (manipulation, computer vision, and motion planning). I earned my M.S.E. in Robotics from the [University of Pennsylvania](https://www.grasp.upenn.edu/), where I conducted robot learning research in the [PAL group](https://www.seas.upenn.edu/~dineshj/pal/index.html) advised by [Prof. Dinesh Jayaraman](https://www.seas.upenn.edu/~dineshj/) and [Prof. Osbert Bastani](https://obastani.github.io/), and received the Outstanding Research Award.
 
-**I am actively seeking opportunities in the fields of manipulation, computer vision, and robot learning, with a strong desire to contribute and drive innovation. Please drop me an email if you are interested in my profile**
+**I am actively seeking opportunities in foundation models, sim2real, reinforcement learning, and dexterous manipulation. Please drop me an email if you are interested in my profile.**
 
 <!-- I am broadly interested in reinforcement learning applied to robotics settings. I aim to develop robust learning methods for robotic tasks that generalize to complex unstructured, and novel environments.  -->
 
